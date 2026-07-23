@@ -1,0 +1,85 @@
+# ===========================================
+# Input
+# ===========================================
+
+input:
+  user_excel: input/users.xlsx
+  sheet_name: Users
+  user_id_column: user_id
+  user_name_column: user_name
+
+# ===========================================
+# Output
+# ===========================================
+
+output:
+  result_excel: output/result.xlsx
+
+# ===========================================
+# Search
+# ===========================================
+
+search:
+
+  tags:
+    - ボカコレ2026冬ex
+    - ボカコレ2026冬ルーキー参加曲
+    - ボカコレ2026冬TOP100ランキング参加曲
+    - ボカコレ2026冬REMIX参加曲
+    - 本当のルーキー祭り2025
+
+  match_mode: OR
+
+  exclude_tags: []
+
+  start_date: 2025-02-19
+  end_date: 2026-02-23
+
+# ===========================================
+# API
+# ===========================================
+
+api:
+  endpoint: https://snapshot.search.nicovideo.jp/api/v2/snapshot/video/contents/search
+  limit: 100
+  sleep: 1.0
+  retry: 3
+  timeout: 30
+  user_agent: niconico-festival-tools
+
+# ===========================================
+# Output Columns
+# ===========================================
+
+columns:
+  - user_id
+  - owner_name
+  - content_id
+  - title
+  - url
+  - registered_at
+  - matched_tags
+  - tags
+  - view_counter
+  - comment_counter
+  - mylist_counter
+  - like_counter
+  - duration
+
+# ===========================================
+# Options
+# ===========================================
+
+options:
+  hyperlink: true
+  remove_duplicates: true
+  sort_by_registered_at: true
+  continue_on_error: true
+
+# ===========================================
+# Logging
+# ===========================================
+
+logging:
+  level: INFO
+  file: logs/collector.log

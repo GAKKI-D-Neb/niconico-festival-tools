@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+
+# Output
+output/
+input/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

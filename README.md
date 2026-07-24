@@ -15,7 +15,7 @@
 
 ---
 
-# 主な機能
+## 主な機能
 
 * ニコニコ動画公式スナップショット検索APIを利用
 * 指定タグ（複数可）の動画を取得
@@ -27,7 +27,7 @@
 
 ---
 
-# ディレクトリ構成
+## ディレクトリ構成
 
 ```text
 .
@@ -49,50 +49,50 @@
 
 ---
 
-# 動作環境
+## 動作環境
 
 * Python 3.11以上
 
 ---
 
-# セットアップ
+## セットアップ
 
-## 1. リポジトリをクローン
+### 1. リポジトリをクローン
 
 ```bash
 git clone https://github.com/GAKKI-D-Neb/niconico-festival-tools.git
 cd niconico-festival-tools
 ```
 
-## 2. 仮想環境を作成
+### 2. 仮想環境を作成
 
-### macOS / Linux
+#### macOS / Linux
 
 ```bash
 python3.11 -m venv .venv
 ```
 
-### Windows
+#### Windows
 
 ```powershell
 python -m venv .venv
 ```
 
-## 3. 仮想環境を有効化
+### 3. 仮想環境を有効化
 
-### macOS / Linux
+#### macOS / Linux
 
 ```bash
 source .venv/bin/activate
 ```
 
-### Windows
+#### Windows
 
 ```powershell
 .venv\Scripts\activate
 ```
 
-## 4. 必要ライブラリをインストール
+### 4. 必要ライブラリをインストール
 
 ```bash
 pip install -r requirements.txt
@@ -100,9 +100,9 @@ pip install -r requirements.txt
 
 ---
 
-# 使用手順
+## 使用手順
 
-## 1. 投稿者一覧を作成する
+### 1. 投稿者一覧を作成する
 
 `input/users.xlsx` を作成し、対象となる投稿者のニコニコユーザーIDと投稿者名を入力します。
 
@@ -113,7 +113,7 @@ pip install -r requirements.txt
 
 ---
 
-## 2. 検索条件を設定する
+### 2. 検索条件を設定する
 
 `config/config.yml` を編集します。
 
@@ -143,7 +143,7 @@ search:
 
 ---
 
-## 3. プログラムを実行する
+### 3. プログラムを実行する
 
 ```bash
 python -m src.main
@@ -151,7 +151,7 @@ python -m src.main
 
 ---
 
-## 4. 処理内容
+### 4. 処理内容
 
 プログラムは以下の流れで動作します。
 
@@ -165,7 +165,7 @@ python -m src.main
 
 ---
 
-## 5. 出力結果
+### 5. 出力結果
 
 処理が完了すると
 
@@ -197,7 +197,7 @@ URL列にはハイパーリンクが設定されているため、そのまま�
 
 ---
 
-# 設定ファイル
+## 設定ファイル
 
 設定は `config/config.yml` で管理します。
 
@@ -216,7 +216,7 @@ URL列にはハイパーリンクが設定されているため、そのまま�
 
 ---
 
-# 使用API
+## 使用API
 
 本ツールでは、ニコニコ動画公式のスナップショット検索APIを利用しています。
 
@@ -224,7 +224,7 @@ https://site.nicovideo.jp/search-api-docs/snapshot/
 
 ---
 
-# 留意事項
+## 留意事項
 
 * 本ツールはニコニコ動画の公式スナップショット検索APIを利用しています。
   * スナップショットAPIのデータはリアルタイムでは更新されず、毎日5:00頃（日本時間）に更新されます。

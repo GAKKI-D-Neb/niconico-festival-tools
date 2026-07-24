@@ -60,7 +60,7 @@
 ## 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/<your-account>/niconico-festival-tools.git
+git clone https://github.com/GAKKI-D-Neb/niconico-festival-tools.git
 cd niconico-festival-tools
 ```
 

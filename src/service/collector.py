@@ -48,7 +48,10 @@ class Collector:
 
         videos = self._remove_duplicates(videos)
 
-        videos = self._sort(videos)
+        videos = self._sort(
+            videos,
+            users,
+        )
 
         self.storage.save_videos(videos)
 
@@ -133,12 +136,18 @@ class Collector:
     def _sort(
         self,
         videos: list[Video],
+        users: dict[int, str],
     ) -> list[Video]:
 
-        if not self.config["options"]["sort_by_registered_at"]:
-            return videos
+        user_order = {
+            user_id: index
+            for index, user_id in enumerate(users.keys())
+        }
 
         return sorted(
             videos,
-            key=lambda x: x.registered_at,
+            key=lambda x: (
+                user_order.get(x.user_id, 999999999),
+                x.registered_at,
+            ),
         )
